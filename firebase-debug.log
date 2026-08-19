@@ -1,0 +1,206 @@
+[debug] [2025-12-07T03:18:08.653Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-07T03:18:08.656Z] > authorizing via signed-in user (abot8639@gmail.com)
+[debug] [2025-12-07T03:18:08.666Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.667Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.668Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.674Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.674Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.680Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.681Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.681Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.682Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.683Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.686Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.686Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.687Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.688Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.688Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.692Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.692Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.692Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.693Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.693Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.695Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.696Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.696Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.697Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.697Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.699Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.699Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.699Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.699Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.699Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.702Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.702Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.702Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.703Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.703Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.715Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.715Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.715Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.715Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.715Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.718Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.718Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.718Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.719Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.719Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.722Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-07T03:18:08.722Z] > authorizing via signed-in user (abot8639@gmail.com)
+[debug] [2025-12-07T03:18:08.723Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.724Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.724Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.724Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.724Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.727Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.727Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.727Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.728Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.728Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.729Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.729Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.729Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.730Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.730Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.731Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.731Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.731Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.732Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.732Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.734Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.735Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.735Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.735Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.735Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.737Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.737Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.738Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.738Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.738Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.740Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.740Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.740Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.740Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.741Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.745Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.745Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.745Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.746Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.746Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.747Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.747Z] Checked if tokens are valid: false, expires at: 1765071517298
+[debug] [2025-12-07T03:18:08.747Z] > refreshing access token with scopes: []
+[debug] [2025-12-07T03:18:08.747Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2025-12-07T03:18:08.748Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:08.964Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:08.964Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.124Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/storage.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.124Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/storage.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.156Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.156Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.163Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.163Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.173Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.173Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.211Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/storage.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.211Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/storage.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.226Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-07T03:18:13.227Z] > authorizing via signed-in user (abot8639@gmail.com)
+[debug] [2025-12-07T03:18:13.229Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-12-07T03:18:13.230Z] > authorizing via signed-in user (abot8639@gmail.com)
+[debug] [2025-12-07T03:18:13.231Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.231Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.264Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.264Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.269Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.269Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.303Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.303Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.393Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.393Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.458Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firestore.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.458Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firestore.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.476Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.476Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.513Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.513Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.518Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.518Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.524Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/cloudfunctions.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.524Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/cloudfunctions.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.526Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.526Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.553Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firestore.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.554Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firestore.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.570Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.570Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.602Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/fcm.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.602Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/fcm.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.606Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.606Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.640Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseapphosting.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.640Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseapphosting.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.657Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.658Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.695Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseio.com [none]
+[debug] [2025-12-07T03:18:13.696Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseio.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.721Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.722Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.754Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.754Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.760Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.760Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.819Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseio.com [none]
+[debug] [2025-12-07T03:18:13.819Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseio.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.822Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.823Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.856Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebasedataconnect.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.856Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebasedataconnect.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.868Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.868Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.900Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseremoteconfig.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.900Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseremoteconfig.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.902Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.903Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.908Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/identitytoolkit.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.909Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/identitytoolkit.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:13.911Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2025-12-07T03:18:13.911Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2025-12-07T03:18:13.939Z] >>> [apiv2][query] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/fcm.googleapis.com [none]
+[debug] [2025-12-07T03:18:13.939Z] >>> [apiv2][(partial)header] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/fcm.googleapis.com x-goog-quota-user=projects/flutter-esp32-1
+[debug] [2025-12-07T03:18:14.056Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-07T03:18:14.056Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.156Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/storage.googleapis.com 403
+[debug] [2025-12-07T03:18:14.156Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/storage.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.157Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/storage.googleapis.com 403
+[debug] [2025-12-07T03:18:14.157Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/storage.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.159Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-07T03:18:14.159Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.269Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/cloudfunctions.googleapis.com 403
+[debug] [2025-12-07T03:18:14.269Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/cloudfunctions.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.283Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/identitytoolkit.googleapis.com 403
+[debug] [2025-12-07T03:18:14.283Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.284Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/identitytoolkit.googleapis.com 403
+[debug] [2025-12-07T03:18:14.284Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/identitytoolkit.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.365Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseremoteconfig.googleapis.com 403
+[debug] [2025-12-07T03:18:14.365Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.459Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firestore.googleapis.com 403
+[debug] [2025-12-07T03:18:14.459Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firestore.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.553Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-07T03:18:14.553Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.554Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firestore.googleapis.com 403
+[debug] [2025-12-07T03:18:14.554Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firestore.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.560Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/fcm.googleapis.com 403
+[debug] [2025-12-07T03:18:14.560Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/fcm.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.663Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseapphosting.googleapis.com 403
+[debug] [2025-12-07T03:18:14.663Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseapphosting.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.663Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebasedataconnect.googleapis.com 403
+[debug] [2025-12-07T03:18:14.663Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebasedataconnect.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.664Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseio.com 403
+[debug] [2025-12-07T03:18:14.664Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseio.com [omitted]
+[debug] [2025-12-07T03:18:14.764Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseio.com 403
+[debug] [2025-12-07T03:18:14.764Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseio.com [omitted]
+[debug] [2025-12-07T03:18:14.764Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseremoteconfig.googleapis.com 403
+[debug] [2025-12-07T03:18:14.764Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/firebaseremoteconfig.googleapis.com [omitted]
+[debug] [2025-12-07T03:18:14.866Z] <<< [apiv2][status] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/fcm.googleapis.com 403
+[debug] [2025-12-07T03:18:14.866Z] <<< [apiv2][body] GET https://serviceusage.googleapis.com/v1/projects/flutter-esp32-1/services/fcm.googleapis.com [omitted]

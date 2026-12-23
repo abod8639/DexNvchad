@@ -1,11 +1,11 @@
 require("nvchad.configs.lspconfig").defaults()
 
-local servers = { "html", "cssls","arduino_language_server","cpp","c", "dartls","ino" }
+-- Note: dartls is managed automatically by flutter-tools.nvim
+local servers = { "html", "cssls", "clangd" }
 vim.lsp.enable(servers)
 
--- read :h vim.lsp.config for changing options of lsp servers 
-local lspconfig = require "lspconfig"
+-- Arduino language server (Neovim 0.11+ vim.lsp.config API)
+vim.lsp.config("arduino_language_server", require("custom.configs.arduino"))
+vim.lsp.enable("arduino_language_server")
 
-lspconfig.arduino_language_server.setup(require("custom.configs.arduino"))
-lspconfig.dartls.setup(require("custom.configs.flutter"))
 

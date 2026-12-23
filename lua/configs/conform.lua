@@ -4,8 +4,9 @@ local options = {
     cpp = { "clang-format" },
     c = { "clang-format" },
     arduino = { "clang-format" },
-    -- css = { "prettier" },
-    -- html = { "prettier" },
+    dart = { "dart_format" },
+    css = { "prettier" },
+    html = { "prettier" },
   },
 
   format_on_save = {
@@ -14,8 +15,5 @@ local options = {
     lsp_fallback = true,
   },
 }
-
--- Make sure to install clang-format
--- For example, on Ubuntu/Debian: sudo apt-get install clang-format
 
 return options

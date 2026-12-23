@@ -248,4 +248,62 @@ return {
       },
     },
   },
+
+  -- تشغيل اختبارات Flutter / Dart داخل Neovim
+  {
+    "nvim-neotest/neotest",
+    dependencies = {
+      "nvim-neotest/nvim-nio",
+      "nvim-lua/plenary.nvim",
+      "nvim-treesitter/nvim-treesitter",
+      "sidlatau/neotest-dart",
+    },
+    keys = {
+      { "<leader>rt", function() require("neotest").run.run() end, desc = "Neotest run nearest" },
+      { "<leader>rf", function() require("neotest").run.run(vim.fn.expand "%") end, desc = "Neotest run file" },
+      { "<leader>rd", function() require("neotest").run.run { strategy = "dap" } end, desc = "Neotest debug nearest" },
+      { "<leader>rs", function() require("neotest").summary.toggle() end, desc = "Neotest toggle summary" },
+      { "<leader>ro", function() require("neotest").output.open { enter = true } end, desc = "Neotest open output" },
+      { "<leader>rO", function() require("neotest").output_panel.toggle() end, desc = "Neotest output panel" },
+    },
+    config = function()
+      require("neotest").setup {
+        adapters = {
+          require "neotest-dart" {
+            command = "flutter",
+            use_lsp = true,
+          },
+        },
+      }
+    end,
+  },
+
+  -- أدوات Laravel (Artisan, Routes, Make, Resources, Hub, Actions)
+  {
+    "adalessa/laravel.nvim",
+    dependencies = {
+      "MunifTanjim/nui.nvim",
+      "nvim-lua/plenary.nvim",
+      "nvim-neotest/nvim-nio",
+    },
+    ft = { "php", "blade" },
+    event = { "BufEnter composer.json" },
+    keys = {
+      { "<leader>pl", function() Laravel.pickers.laravel() end, desc = "Laravel picker" },
+      { "<leader>pa", function() Laravel.pickers.artisan() end, desc = "Laravel artisan" },
+      { "<leader>pr", function() Laravel.pickers.routes() end, desc = "Laravel routes" },
+      { "<leader>pm", function() Laravel.pickers.make() end, desc = "Laravel make" },
+      { "<leader>po", function() Laravel.pickers.resources() end, desc = "Laravel resources" },
+      { "<leader>pc", function() Laravel.commands.run "actions" end, desc = "Laravel code actions" },
+      { "<leader>pu", function() Laravel.commands.run "hub" end, desc = "Laravel artisan hub" },
+      { "<leader>ph", function() Laravel.run "artisan docs" end, desc = "Laravel docs" },
+    },
+    opts = {
+      features = {
+        pickers = {
+          provider = "telescope",
+        },
+      },
+    },
+  },
 }

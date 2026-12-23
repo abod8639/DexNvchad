@@ -1,7 +1,7 @@
 require("nvchad.configs.lspconfig").defaults()
 
 -- Note: dartls is managed automatically by flutter-tools.nvim
-local servers = { "html", "cssls", "clangd" }
+local servers = { "html", "cssls", "clangd", "intelephense" }
 vim.lsp.enable(servers)
 
 -- Arduino language server (Neovim 0.11+ vim.lsp.config API)
